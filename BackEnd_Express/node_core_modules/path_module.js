@@ -24,6 +24,16 @@ console.log(`File name without extension: ${path.basename(__filename, path.extna
 //The join() method takes all the path segments you pass in and joins them into one clean, normalized path.
 const joinedPath = path.join(__dirname, 'test', 'test.txt');
 console.log(joinedPath);
+
+//The format() method returns a path string from an object - the opposite of parse().
+const parsedPath = path.format({
+    root: '/',
+    dir: '/home/user/dir',
+    base: 'file.txt',
+    ext: '.txt',
+    name: 'file'
+});
+console.log(parsedPath);
 async function writeToFile(){
     try {
         await fs.mkdir(path.join(__dirname, 'test'), { recursive: true });

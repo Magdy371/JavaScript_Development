@@ -1,0 +1,251 @@
+[DOCUMENT_METADATA]
+document_id = "DOC-2025-001-A7F3"
+document_title = "Enterprise Knowledge Base and Research Corpus"
+document_version = "3.4.1"
+document_status = "active"
+document_classification = "internal"
+created_at = "2025-01-10T08:30:00Z"
+updated_at = "2025-07-18T16:45:22Z"
+created_by = "Knowledge Systems Team"
+owner = "Data Platform Engineering"
+reviewed_by = "Compliance and Governance"
+retention_policy = "seven_years"
+language = "en-US"
+region = "us-east"
+encoding = "UTF-8"
+checksum = "sha256:a9b7c5d3e1f8..."
+chunk_strategy = "semantic_overlap"
+chunk_size = 1200
+chunk_overlap = 180
+maximum_chunk_length = 1500
+minimum_chunk_length = 300
+total_expected_chunks = 32
+
+[AUTHORS]
+primary_author = "Dr. Leila Hassan"
+secondary_author = "Marcus Chen"
+contributor_01 = "Priya Raman"
+contributor_02 = "Jonas Müller"
+contributor_03 = "Camille Dupont"
+contributor_04 = "Ahmed El-Sayed"
+editor = "Sofia Alvarez"
+technical_reviewer = "Noah Williams"
+legal_reviewer = "Maya Thompson"
+publisher = "Northstar Research Publishing"
+
+[TOPICS]
+topic_01 = "artificial intelligence"
+topic_02 = "machine learning"
+topic_03 = "natural language processing"
+topic_04 = "retrieval augmented generation"
+topic_05 = "vector databases"
+topic_06 = "semantic search"
+topic_07 = "distributed systems"
+topic_08 = "cloud infrastructure"
+topic_09 = "data governance"
+topic_10 = "cybersecurity"
+topic_11 = "privacy engineering"
+topic_12 = "software architecture"
+topic_13 = "observability"
+topic_14 = "performance optimization"
+topic_15 = "business continuity"
+
+[KEYWORDS]
+keyword_01 = "embedding"
+keyword_02 = "indexing"
+keyword_03 = "reranking"
+keyword_04 = "hybrid search"
+keyword_05 = "tokenization"
+keyword_06 = "chunking"
+keyword_07 = "metadata"
+keyword_08 = "grounding"
+keyword_09 = "hallucination"
+keyword_10 = "prompt engineering"
+keyword_11 = "LLM"
+keyword_12 = "RAG"
+keyword_13 = "API"
+keyword_14 = "latency"
+keyword_15 = "throughput"
+keyword_16 = "cache"
+keyword_17 = "queue"
+keyword_18 = "sharding"
+keyword_19 = "replication"
+keyword_20 = "encryption"
+
+[CHUNK_001]
+id = "CHUNK-0001"
+topic = "document overview"
+page_range = "1-3"
+section = "executive summary"
+start_offset = 0
+end_offset = 1196
+priority = 10
+summary = "Provides an overview of the document, its purpose, scope, intended audience, and the major themes addressed."
+
+[CHUNK_002]
+id = "CHUNK-0002"
+topic = "architecture principles"
+page_range = "3-7"
+section = "foundational concepts"
+start_offset = 1016
+end_offset = 2210
+priority = 9
+summary = "Describes foundational architecture principles, including modularity, scalability, reliability, and maintainability."
+
+[CHUNK_003]
+id = "CHUNK-0003"
+topic = "data lifecycle"
+page_range = "7-11"
+section = "ingestion and processing"
+start_offset = 2030
+end_offset = 3225
+priority = 8
+summary = "Explains the stages of the data lifecycle from collection and validation through transformation and archival."
+
+[CHUNK_004]
+id = "CHUNK-0004"
+topic = "retrieval systems"
+page_range = "11-16"
+section = "search architecture"
+start_offset = 3045
+end_offset = 4240
+priority = 10
+summary = "Introduces search architecture, indexing workflows, query processing, ranking, and result aggregation."
+
+[CHUNK_005]
+id = "CHUNK-0005"
+topic = "security controls"
+page_range = "16-20"
+section = "threat modeling"
+start_offset = 4060
+end_offset = 5255
+priority = 10
+summary = "Defines security control categories and a structured approach to identifying and mitigating threats."
+
+[CHUNK_006]
+id = "CHUNK-0006"
+topic = "performance"
+page_range = "20-24"
+section = "benchmarks"
+start_offset = 5075
+end_offset = 6270
+priority = 7
+summary = "Presents benchmark methodology, workload profiles, key performance indicators, and reporting conventions."
+
+[CHUNK_007]
+id = "CHUNK-0007"
+topic = "compliance"
+page_range = "24-29"
+section = "governance framework"
+start_offset = 6090
+end_offset = 7285
+priority = 9
+summary = "Summarizes governance responsibilities, audit requirements, policy enforcement, and compliance evidence."
+
+[CHUNK_008]
+id = "CHUNK-0008"
+topic = "operations"
+page_range = "29-34"
+section = "monitoring and incident response"
+start_offset = 7105
+end_offset = 8300
+priority = 8
+summary = "Documents monitoring practices, alert routing, incident triage, recovery, and post-incident review."
+
+[CHUNK_009]
+id = "CHUNK-0009"
+topic = "testing"
+page_range = "34-38"
+section = "quality assurance"
+start_offset = 8120
+end_offset = 9315
+priority = 8
+summary = "Covers unit, integration, load, security, and regression testing strategies and acceptance criteria."
+
+[CHUNK_010]
+id = "CHUNK-0010"
+topic = "deployment"
+page_range = "38-43"
+section = "delivery pipeline"
+start_offset = 9135
+end_offset = 10330
+priority = 9
+summary = "Describes build, validation, promotion, rollback, and deployment safeguards for production environments."
+
+[ACCESS_CONTROL]
+visibility = "authenticated_users"
+reader_group = "engineering-readers"
+editor_group = "knowledge-editors"
+admin_group = "knowledge-admins"
+allow_export = false
+allow_download = false
+watermark = "INTERNAL - CONTROLLED DOCUMENT"
+dlp_profile = "enterprise-confidential"
+
+[PROVENANCE]
+source_system = "northstar-docs"
+source_url = "https://documents.example.internal/corp/KB-2025-001"
+source_type = "approved_internal_repository"
+ingestion_job = "kb-ingest-20250718-164500"
+ingestion_worker = "worker-east-04"
+ingest_timestamp = "2025-07-18T16:45:22Z"
+transform_version = "chunker-v4.2.0"
+embeddings_model = "text-embedding-3-large"
+embedding_dimensions = 3072
+vector_store = "pgvector-cluster-primary"
+
+[TAGS]
+category = "technical-documentation"
+team = "data-platform"
+product = "knowledge-search"
+environment = "production"
+doc_type = "reference"
+confidentiality = "confidential"
+review_cycle = "annual"
+next_review_date = "2026-07-18"
+
+[STATISTICS]
+word_count = 18450
+character_count = 112860
+sentence_count = 924
+paragraph_count = 286
+table_count = 18
+code_sample_count = 42
+image_count = 11
+chart_count = 7
+footnote_count = 15
+citation_count = 68
+unique_token_estimate = 3275
+average_sentence_length = 19.96
+reading_time_minutes = 74
+
+[LOCALIZATION]
+source_locale = "en-US"
+translated_locales = "en-GB, de-DE, fr-FR, es-ES, ja-JP"
+translation_status = "in_progress"
+translation_provider = "internal-localization-service"
+last_translation = "2025-07-15T09:12:00Z"
+
+[QUALITY_SIGNALS]
+completeness_score = 0.94
+accuracy_score = 0.91
+freshness_score = 0.88
+readability_score = 0.86
+citation_score = 0.93
+duplicate_risk = 0.03
+low_quality_chunk_count = 2
+manual_review_required = true
+
+[RELATIONS]
+related_document_01 = "DOC-2025-002-B1C8"
+related_document_02 = "DOC-2025-003-D4E2"
+related_document_03 = "DOC-2024-118-K9L4"
+supersedes = "DOC-2024-089-M2P7"
+superseded_by = "none"
+parent_collection = "COL-ENGINEERING-KB"
+
+[END_OF_DOCUMENT]
+final_page = 86
+last_line = 18449
+copyright = "Northstar Research Publishing, 2025"
+license = "Internal Use License v2.1"

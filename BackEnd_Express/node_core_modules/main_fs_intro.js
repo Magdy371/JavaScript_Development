@@ -7,54 +7,54 @@
  * Many fs module methods are available in both asynchronous and synchronous forms, 
  * while some are only available asynchronously.
 */
-// const fs = require('fs');
-// {
-//     fs.writeFile() // Asynchronous file writing
-//     fs.writeFileSync() // Synchronous file writing
+const fs = require('fs');
+{
+    fs.writeFile() // Asynchronous file writing
+    fs.writeFileSync() // Synchronous file writing
 
-//     fs.readFile() // Asynchronous file reading
-//     fs.readFileSync() // Synchronous file reading
+    fs.readFile() // Asynchronous file reading
+    fs.readFileSync() // Synchronous file reading
 
-//     fs.open() // Asynchronous open
-//     fs.openSync() // Synchronous open
+    fs.open() // Asynchronous open
+    fs.openSync() // Synchronous open
 
-//     fs.openAsBlob() // Asynchronous, no synchronous counterpart
+    fs.openAsBlob() // Asynchronous, no synchronous counterpart
 
-//     fs.opendir() // Opens directory
-//     fs.opendirSync() // Synchronous directory open
-// }
+    fs.opendir() // Opens directory
+    fs.opendirSync() // Synchronous directory open
+}
 
-// //Here's the basic syntax for the asynchronous usage of the methods:
-// {
-//     fs.writeFile("filePath", "content", "utf8", (err) => {
-//         if (err) {
-//             throw err;
-//         }
-//         console.log("File written to!");
-//     });
-// }
+//Here's the basic syntax for the asynchronous usage of the methods:
+{
+    fs.writeFile("filePath", "content", "utf8", (err) => {
+        if (err) {
+            throw err;
+        }
+        console.log("File written to!");
+    });
+}
 
-// //For the promises version, you can import that from fs/promises or chain promises to your fs import.
-// {
-//     async function promiseFSexample() {
-//         try {
-//             await fs.readFile("filePath", "content", "utf8");
-//             console.log("File written to!")
-//         } catch (err) {
-//             console.error(err);
-//         }
-//     }
-//     promiseFSexample
-// }
-// //And here's the synchronous version:
-// {
-//     try {
-//         fs.writeFileSync("filePath", "content", "utf8");
-//         console.log("File written to!");
-//     } catch (err) {
-//         console.error("Error:", err);
-//     }
-// }
+//For the promises version, you can import that from fs/promises or chain promises to your fs import.
+{
+    async function promiseFSexample() {
+        try {
+            await fs.readFile("filePath", "content", "utf8");
+            console.log("File written to!")
+        } catch (err) {
+            console.error(err);
+        }
+    }
+    promiseFSexample
+}
+//And here's the synchronous version:
+{
+    try {
+        fs.writeFileSync("filePath", "content", "utf8");
+        console.log("File written to!");
+    } catch (err) {
+        console.error("Error:", err);
+    }
+}
 
 /**
  * The writeFile() method lets you write to a file. If the file doesn't exist, it creates it at the specified path. 
