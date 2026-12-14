@@ -1,0 +1,18 @@
+{
+  "Starters": [
+    "Bread",
+    "Soup",
+    "Salad"
+  ],
+  "Main Course": [
+    "Rice",
+    "Pasta",
+    "Meat",
+    "Fish"
+  ],
+  "Desserts": [
+    "Ice Cream",
+    "Cake",
+    "Fruit"
+  ]
+}
